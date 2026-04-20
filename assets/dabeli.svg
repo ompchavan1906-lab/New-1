@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 360'>
+<rect width='600' height='360' fill='#fff2e7'/>
+<ellipse cx='300' cy='225' rx='190' ry='55' fill='#d4a26c'/>
+<ellipse cx='300' cy='205' rx='185' ry='43' fill='#f7c98f'/>
+<rect x='130' y='196' width='340' height='35' rx='16' fill='#b93e2e'/>
+<circle cx='210' cy='213' r='5' fill='#f2d57a'/><circle cx='300' cy='212' r='5' fill='#f2d57a'/><circle cx='390' cy='213' r='5' fill='#f2d57a'/>
+<text x='300' y='330' text-anchor='middle' font-family='Poppins,Arial' font-size='34' fill='#7c2e22'>Dabeli</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg width="1045" height="523" viewBox="0 0 1045 523" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Bhagyalaxmi Milk and Milk Product logo</title>
+  <desc id="desc">Green rounded badge with Bhagyalaxmi wordmark and milk drop emblem.</desc>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(522 262) rotate(90) scale(250 522)">
+      <stop stop-color="#F5F5F5"/>
+      <stop offset="1" stop-color="#E9E9E9"/>
+    </radialGradient>
+    <linearGradient id="badge" x1="523" y1="66" x2="523" y2="434" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08B86A"/>
+      <stop offset="1" stop-color="#08AA62"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1045" height="523" fill="url(#bg)"/>
+
+  <path d="M56 158C56 110 96 70 145 70H900C949 70 989 110 989 158V330C989 379 949 419 900 419H145C96 419 56 379 56 330V158Z" fill="url(#badge)" stroke="#ACD35B" stroke-width="8"/>
+  <path d="M56 332C200 390 854 390 989 330V355C989 398 949 434 900 434H145C96 434 56 398 56 355V332Z" fill="#08A35F"/>
+
+  <text x="108" y="304" fill="white" font-family="Poppins, Arial, sans-serif" font-size="135" font-weight="700" letter-spacing="0">Bhagyalaxmi</text>
+  <text x="516" y="363" fill="white" font-family="Poppins, Arial, sans-serif" font-size="63" font-weight="400">Milk &amp; Milk Product</text>
+
+  <path d="M468 70C478 49 498 44 516 49C502 67 504 86 520 104C489 109 473 95 468 70Z" fill="#F8F8F8" stroke="#ACD35B" stroke-width="4"/>
+  <path d="M531 46C544 28 574 26 592 41C572 60 565 82 573 111C549 108 535 89 531 46Z" fill="#F8F8F8" stroke="#ACD35B" stroke-width="4"/>
+  <path d="M500 70C517 43 549 36 571 56C578 111 556 142 521 142C495 140 482 104 500 70Z" fill="#F8F8F8" stroke="#ACD35B" stroke-width="4"/>
+</svg>
